@@ -1,0 +1,23 @@
+ id |                      issue                       | issue_count | severity |           treatment            
+----+--------------------------------------------------+-------------+----------+--------------------------------
+  1 | duplicate order_id                               |           0 | High     | none expected
+  2 | duplicate order line key                         |           0 | High     | none expected
+  3 | order lines without an order                     |           0 | High     | excluded by join
+  4 | order lines with unknown product                 |           0 | High     | excluded by join
+  5 | orders with unknown customer                     |           0 | High     | excluded by join
+  6 | price zero or below                              |           0 | High     | none expected
+  7 | negative freight                                 |           0 | Medium   | none expected
+  8 | review score outside 1-5                         |           0 | Medium   | none expected
+  9 | superseded reviews                               |         551 | Low      | latest review kept
+ 10 | products without category                        |         610 | Medium   | labelled unknown
+ 11 | products with untranslated category              |          13 | Low      | Portuguese name kept
+ 12 | products with zero weight                        |           4 | Low      | weight not used
+ 13 | payment differs from items + freight by over R$1 |         249 | Medium   | sales use item price
+ 14 | orders without items                             |         775 | Medium   | kept, flagged
+ 15 | orders without payment                           |           1 | Low      | kept, flagged
+ 16 | carrier date before approval                     |        1359 | Low      | approval date not used in KPIs
+ 17 | delivered before carrier pickup                  |          23 | Low      | kept, flagged
+ 18 | delivered status without delivery date           |           8 | Low      | excluded from delivery KPIs
+ 19 | delivery date on non-delivered order             |           6 | Low      | excluded from delivery KPIs
+(19 rows)
+
