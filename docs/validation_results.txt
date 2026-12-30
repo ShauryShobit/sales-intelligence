@@ -1,0 +1,19 @@
+CREATE VIEW
+T4. State SP, year 2018
+   sales    | orders |  aov   
+------------+--------+--------
+ 2960471.25 |  23599 | 125.45
+(1 row)
+
+T5. Category health_beauty, November 2017
+  sales   | orders |  aov   
+----------+--------+--------
+ 78976.65 |    529 | 149.29
+(1 row)
+
+T6. State RJ, year 2018: late delivery rate
+ late_pct 
+----------
+    13.73
+(1 row)
+
